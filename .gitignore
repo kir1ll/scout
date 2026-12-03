@@ -1,0 +1,36 @@
+# Credentials, key material and local runtime state. This project describes secrets;
+# it never stores them.
+.env
+.env.*
+!.env.example
+*credentials*.json
+*secrets*.json
+*token*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+*.age
+*.gpg
+id_rsa*
+id_ed25519*
+.openclaw/
+.codex/
+node_modules/
+__pycache__/
+*.pyc
+*.sqlite*
+*.db
+*.log
+*.bak
+*.bak.*
+# Raw exports, downloads and transcripts can contain secrets; keep findings with
+# source pointers instead.
+raw/
+exports/
+downloads/
+transcripts/
+*.zip
+# Images pasted into CLI sessions; never commit.
+.openclaw-cli-images/
